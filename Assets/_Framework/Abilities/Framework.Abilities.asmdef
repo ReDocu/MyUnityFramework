@@ -1,0 +1,17 @@
+{
+    "name": "Framework.Abilities",
+    "rootNamespace": "Framework.Abilities",
+    "references": [
+        "Framework.Core",
+        "Framework.Combat"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

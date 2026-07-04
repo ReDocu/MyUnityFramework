@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6487190133100332285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5fd9bb6ce09c947a9a3b0df60f8c41, type: 3}
+  m_Name: 8aa58866-df6a-47ed-a6a8-691864f4a9cb
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.DialogueNode
+  <IsPlayerSpeaking>k__BackingField: 1
+  <Text>k__BackingField: Who are you?
+  _children:
+  - 3a821b2d-2593-44b3-a5f4-33f8da0f89b7
+  _rect:
+    serializedVersion: 2
+    x: 250
+    y: 0
+    width: 200
+    height: 100
+  <OnEnterAction>k__BackingField: 
+  <OnExitAction>k__BackingField: 
+  _condition:
+    _and: []
+--- !u!114 &-4992933004976738481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5fd9bb6ce09c947a9a3b0df60f8c41, type: 3}
+  m_Name: 88aac92c-d982-40a3-94a7-e488d573e71d
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.DialogueNode
+  <IsPlayerSpeaking>k__BackingField: 0
+  <Text>k__BackingField: Welcome, traveler. The old ruins to the north have been
+    restless lately.
+  _children:
+  - 8aa58866-df6a-47ed-a6a8-691864f4a9cb
+  - 0c5be3ee-06a6-48d5-82dd-e944f4ca82a4
+  _rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 200
+    height: 100
+  <OnEnterAction>k__BackingField: 
+  <OnExitAction>k__BackingField: 
+  _condition:
+    _and: []
+--- !u!114 &-2128958866923313320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5fd9bb6ce09c947a9a3b0df60f8c41, type: 3}
+  m_Name: 3a821b2d-2593-44b3-a5f4-33f8da0f89b7
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.DialogueNode
+  <IsPlayerSpeaking>k__BackingField: 0
+  <Text>k__BackingField: I am the elder of this village, keeper of what little history
+    we have left.
+  _children: []
+  _rect:
+    serializedVersion: 2
+    x: 500
+    y: 0
+    width: 200
+    height: 100
+  <OnEnterAction>k__BackingField: 
+  <OnExitAction>k__BackingField: 
+  _condition:
+    _and: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94f75abd43788b248afa163db94d2dba, type: 3}
+  m_Name: RPGElderDialogue
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.Dialogue
+  _nodes:
+  - {fileID: -4992933004976738481}
+  - {fileID: -6487190133100332285}
+  - {fileID: 469570418123635408}
+  - {fileID: -2128958866923313320}
+  - {fileID: 5373458540438847854}
+  _newNodeOffset: {x: 250, y: 0}
+--- !u!114 &469570418123635408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5fd9bb6ce09c947a9a3b0df60f8c41, type: 3}
+  m_Name: 0c5be3ee-06a6-48d5-82dd-e944f4ca82a4
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.DialogueNode
+  <IsPlayerSpeaking>k__BackingField: 1
+  <Text>k__BackingField: Any work for me?
+  _children:
+  - 8667d798-64b2-4dbf-a338-c45622da9779
+  _rect:
+    serializedVersion: 2
+    x: 250
+    y: 0
+    width: 200
+    height: 100
+  <OnEnterAction>k__BackingField: 
+  <OnExitAction>k__BackingField: 
+  _condition:
+    _and: []
+--- !u!114 &5373458540438847854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5fd9bb6ce09c947a9a3b0df60f8c41, type: 3}
+  m_Name: 8667d798-64b2-4dbf-a338-c45622da9779
+  m_EditorClassIdentifier: Framework.Dialogue::Framework.Dialogue.DialogueNode
+  <IsPlayerSpeaking>k__BackingField: 0
+  <Text>k__BackingField: Clear the wolves from the ruins and there will be a reward
+    waiting for you.
+  _children: []
+  _rect:
+    serializedVersion: 2
+    x: 500
+    y: 0
+    width: 200
+    height: 100
+  <OnEnterAction>k__BackingField: 
+  <OnExitAction>k__BackingField: 
+  _condition:
+    _and: []

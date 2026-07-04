@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ce253648e6b6a048add1735e5887a7a, type: 3}
+  m_Name: RPGSecondWind
+  m_EditorClassIdentifier: Framework.Abilities::Framework.Abilities.Ability
+  <DisplayName>k__BackingField: Second Wind
+  <Icon>k__BackingField: {fileID: 0}
+  <CooldownTime>k__BackingField: 3
+  <ManaCost>k__BackingField: 20
+  _targetingStrategy: {fileID: 11400000, guid: f6bc2aa6ec7641245acb2c59b598016a, type: 2}
+  _filterStrategies: []
+  _effectStrategies:
+  - {fileID: 11400000, guid: 5c840dd727b291848929540d507a542d, type: 2}

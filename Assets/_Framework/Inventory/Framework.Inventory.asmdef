@@ -1,0 +1,23 @@
+{
+    "name": "Framework.Inventory",
+    "rootNamespace": "Framework.Inventory",
+    "references": [
+        "Framework.Core",
+        "Framework.Persistence",
+        "Framework.UI",
+        "Framework.Conditions",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

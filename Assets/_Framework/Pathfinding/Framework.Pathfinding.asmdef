@@ -1,0 +1,17 @@
+{
+    "name": "Framework.Pathfinding",
+    "rootNamespace": "Framework.Pathfinding",
+    "references": [
+        "Framework.Core",
+        "Framework.Grid"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

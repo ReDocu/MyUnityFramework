@@ -1,0 +1,19 @@
+{
+    "name": "Framework.Dialogue.UI",
+    "rootNamespace": "Framework.Dialogue.UI",
+    "references": [
+        "Framework.Dialogue",
+        "Framework.UI",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

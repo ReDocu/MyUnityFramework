@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886002edbcf87c044968902182e7d09c, type: 3}
+  m_Name: RTSHouseDefinition
+  m_EditorClassIdentifier: Framework.BuildingPlacement::Framework.BuildingPlacement.BuildingDefinitionSO
+  <Prefab>k__BackingField: {fileID: 4784448877091746433, guid: ce7c25f2c88386547ac6f13ed4b6059f, type: 3}
+  <GhostPrefab>k__BackingField: {fileID: 0}
+  <Icon>k__BackingField: {fileID: 0}
+  <Cost>k__BackingField:
+    <Amounts>k__BackingField:
+    - <Type>k__BackingField: {fileID: 11400000, guid: 42720e320611d604888f22d6dc9144c1, type: 2}
+      <Amount>k__BackingField: 100
+    - <Type>k__BackingField: {fileID: 11400000, guid: 133ad090772d02245a06454c263974f7, type: 2}
+      <Amount>k__BackingField: 50
+  <PlacementMaterial>k__BackingField: {fileID: 0}
+  <OverlapExtents>k__BackingField: {x: 1.2, y: 1, z: 1.2}

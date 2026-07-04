@@ -1,0 +1,48 @@
+{
+    "name": "Framework.Tests.EditMode",
+    "rootNamespace": "Framework.Tests.EditMode",
+    "references": [
+        "Framework.Core",
+        "Framework.Audio",
+        "Framework.Persistence",
+        "Framework.Input",
+        "Framework.Stats",
+        "Framework.Combat",
+        "Framework.UI",
+        "Framework.Grid",
+        "Framework.Pathfinding",
+        "Framework.Commands",
+        "Framework.Conditions",
+        "Framework.Economy",
+        "Framework.Selection",
+        "Framework.Abilities",
+        "Framework.BuildingPlacement",
+        "Framework.Dialogue",
+        "Framework.Inventory",
+        "Framework.ProcGen",
+        "Framework.DOTS",
+        "Unity.Entities",
+        "Unity.Transforms",
+        "Unity.Collections",
+        "Unity.Mathematics",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

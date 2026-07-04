@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30b8c0fd9f6474f42b72841752183248, type: 3}
+  m_Name: PGTileset
+  m_EditorClassIdentifier: Framework.ProcGen::Framework.ProcGen.Dungeon.Tileset
+  tiles:
+  - variants:
+    - {fileID: 2905296640029758322, guid: ddf9e8e78921de341b3ec2317a4a6bfa, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants:
+    - {fileID: 6790217318385985893, guid: 07791573afe542942a92486b2b5c05d1, type: 3}
+  - variants: []

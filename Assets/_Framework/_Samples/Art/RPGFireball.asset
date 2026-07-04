@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ce253648e6b6a048add1735e5887a7a, type: 3}
+  m_Name: RPGFireball
+  m_EditorClassIdentifier: Framework.Abilities::Framework.Abilities.Ability
+  <DisplayName>k__BackingField: Fireball
+  <Icon>k__BackingField: {fileID: 0}
+  <CooldownTime>k__BackingField: 5
+  <ManaCost>k__BackingField: 30
+  _targetingStrategy: {fileID: 11400000, guid: 326439b7ff54a3b43af704102806bc4c, type: 2}
+  _filterStrategies:
+  - {fileID: 11400000, guid: 54b4e99b02e5fd04a827dd752f8f2b14, type: 2}
+  _effectStrategies:
+  - {fileID: 11400000, guid: 196084267e38b454397386814260ff25, type: 2}
