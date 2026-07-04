@@ -22,6 +22,8 @@ Unity 6 재사용 게임플레이 프레임워크. 장르 공통 시스템(전�
 | **3 택틱스·RTS·RPG** | Grid · Pathfinding · Commands · Spawning · Selection · Economy · BuildingPlacement · Conditions · Abilities · Inventory · Dialogue | 제네릭 그리드(사각/헥스), A*/BFS, 턴 시스템, 웨이브 스폰, 마퀴 선택, 자원 경제, 고스트 건물 배치, CNF 술어, SO 어빌리티 파이프라인, 슬롯 인벤토리+장비+드랍 테이블, 노드그래프 대화+퀘스트(+전용 에디터) |
 | **4 절차 생성·ECS** | ProcGen(Dungeon/Streaming) · DOTS | 룸-그래프 던전 파이프라인(시드 결정론), 무한 러너 청크 스트리밍(풀 재사용), Entities 유틸(스레드 RNG·수명·이동) |
 
+전체 asmdef 의존 그래프와 핵심 모듈 UML(클래스 다이어그램)은 **[docs/architecture.md](docs/architecture.md)** 에서 볼 수 있습니다.
+
 ## 데모 씬 (`Assets/_Framework/_Samples/Scenes/`)
 
 | 씬 | 조합 |
